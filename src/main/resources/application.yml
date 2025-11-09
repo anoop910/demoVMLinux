@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: StringManagementDemo
+
+app:
+    message:
+        welcome: <h1> Welcome my POC - (Proof of Concept) and try it </h1>
+        greet: <h1> Hello User, Welcome </h1>
+    name:
+        first: <h1> Anoop </h1>
+        last: <h1>kumar </h1>
